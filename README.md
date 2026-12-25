@@ -3,9 +3,12 @@
 **Command-line access to the KLEOS *Klebsiella pneumoniae* genomic surveillance database.**
 
 [![PyPI](https://img.shields.io/pypi/v/kleos-cli.svg)](https://pypi.org/project/kleos-cli/)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/kleos-cli.svg)](https://pypi.org/project/kleos-cli/)
+[![Docker Hub](https://img.shields.io/docker/v/bbeckleyhub/kleos-cli?label=Docker%20Hub&logo=docker)](https://hub.docker.com/r/bbeckleyhub/kleos-cli)
+[![Docker Pulls](https://img.shields.io/docker/pulls/bbeckleyhub/kleos-cli?label=docker%20pulls&logo=docker)](https://hub.docker.com/r/bbeckleyhub/kleos-cli)
+[![Docker Image Size](https://img.shields.io/docker/image-size/bbeckleyhub/kleos-cli/latest?label=image%20size&logo=docker)](https://hub.docker.com/r/bbeckleyhub/kleos-cli)
 [![Data release](https://img.shields.io/badge/data%20release-v1.0.0-blue)](https://github.com/bbeckley-hub/argus-data/releases/tag/kleos-data-v1.0.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Docker Hub](https://img.shields.io/docker/v/bbeckleyhub/kleos-cli?label=Docker%20Hub&logo=docker)](https://hub.docker.com/r/bbeckleyhub/kleos-cli)
 
 KLEOS-CLI queries a master table of **136,069 *Klebsiella pneumoniae* assemblies** with **49 fields** per genome: Oxford MLST sequence types, Kaptive K-locus (KL) and O-locus (OL) typing, geographic and epidemiological metadata (country, region, source, host, year), assembly quality (BUSCO, CheckM, contig N50, GC content), plus **AMR, VFDB, and plasmid gene annotations** joined by accession at query time. It exports accession, BioSample, and BioProject identifiers for direct integration with NCBI `datasets`.
 
