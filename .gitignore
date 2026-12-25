@@ -1,0 +1,14 @@
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.swp
+# Data release zip is published via argus-data; not committed here
+kleos-data.zip
+kleos-data.zip.sha256
+kleos-data/

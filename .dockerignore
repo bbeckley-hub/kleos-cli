@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Dev / CI
+.git/
+.github/
+tests/
+scripts/
+*.bak
+*.bak2
+*.pre-*
+
+# Release assets (published via argus-data, not needed in image)
+kleos-data.zip
+kleos-data.zip.sha256
+kleos-data/
+
+# Meta
+Dockerfile
+.dockerignore

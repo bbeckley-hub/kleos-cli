@@ -1,0 +1,371 @@
+========================================================================
+KLEOS-CLI Test Results
+========================================================================
+kleos_cli version: 0.1.0
+Python:            3.13.5
+Executable:        /home/brown-beckley/anaconda3/bin/python
+Platform:          linux
+Generated:         2026-12-25T18:05:20
+Repo root:         /home/brown-beckley/kleos-cli
+Data directory:    /home/brown-beckley/anaconda3/share/kleos/data
+========================================================================
+
+========================================================================
+  1. Module metadata
+========================================================================
+  [PASS] __version__ exists
+  [PASS] __version__ is non-empty string
+  [PASS] __author__ exists
+  [PASS] __affiliation__ exists
+  [PASS] __license__ exists
+  [PASS] WEB_URL is https
+  [PASS] GITHUB_URL is https
+  [PASS] GITHUB_ISSUES is https
+  [PASS] WEB_URL points to argus-db.org/kleos
+  [PASS] DATA_REPO
+  [PASS] DATA_TAG_PREFIX
+  [PASS] DATA_ASSET_NAME
+
+========================================================================
+  2. LINEAGE_SIGNATURES
+========================================================================
+  [PASS] 13 lineages defined
+  [PASS] lineage 'ST258' defined
+  [PASS] lineage 'ST11' defined
+  [PASS] lineage 'ST147' defined
+  [PASS] lineage 'ST307' defined
+  [PASS] lineage 'ST512' defined
+  [PASS] lineage 'ST101' defined
+  [PASS] lineage 'ST383' defined
+  [PASS] lineage 'ST17' defined
+  [PASS] lineage 'ST15' defined
+  [PASS] lineage 'ST395' defined
+  [PASS] lineage 'ST23' defined
+  [PASS] lineage 'ST86' defined
+  [PASS] lineage 'ST65' defined
+  [PASS] 'ST258' has 'st'
+  [PASS] 'ST258' st value is a string
+  [PASS] 'ST11' has 'st'
+  [PASS] 'ST11' st value is a string
+  [PASS] 'ST147' has 'st'
+  [PASS] 'ST147' st value is a string
+  [PASS] 'ST307' has 'st'
+  [PASS] 'ST307' st value is a string
+  [PASS] 'ST512' has 'st'
+  [PASS] 'ST512' st value is a string
+  [PASS] 'ST101' has 'st'
+  [PASS] 'ST101' st value is a string
+  [PASS] 'ST383' has 'st'
+  [PASS] 'ST383' st value is a string
+  [PASS] 'ST17' has 'st'
+  [PASS] 'ST17' st value is a string
+  [PASS] 'ST15' has 'st'
+  [PASS] 'ST15' st value is a string
+  [PASS] 'ST395' has 'st'
+  [PASS] 'ST395' st value is a string
+  [PASS] 'ST23' has 'st'
+  [PASS] 'ST23' st value is a string
+  [PASS] 'ST86' has 'st'
+  [PASS] 'ST86' st value is a string
+  [PASS] 'ST65' has 'st'
+  [PASS] 'ST65' st value is a string
+  [PASS] ST258 → 258
+  [PASS] ST11 → 11
+  [PASS] ST23 → 23
+
+========================================================================
+  3. LIST_FIELDS
+========================================================================
+  [PASS] has at least 10 fields
+  [PASS] 'st' in LIST_FIELDS
+  [PASS] 'kl' in LIST_FIELDS
+  [PASS] 'kt' in LIST_FIELDS
+  [PASS] 'ol' in LIST_FIELDS
+  [PASS] 'ot' in LIST_FIELDS
+  [PASS] 'country' in LIST_FIELDS
+  [PASS] 'region' in LIST_FIELDS
+  [PASS] 'source' in LIST_FIELDS
+  [PASS] 'host' in LIST_FIELDS
+  [PASS] 'year' in LIST_FIELDS
+  [PASS] 'assembly_level' in LIST_FIELDS
+  [PASS] 'mlst_status' in LIST_FIELDS
+  [PASS] 'kaptive_status' in LIST_FIELDS
+  [PASS] st maps to mlst_st
+  [PASS] kl maps to kl_locus
+  [PASS] kt maps to kl_type
+  [PASS] ol maps to ol_locus
+  [PASS] ot maps to ol_type
+
+========================================================================
+  4. EXT_MAP and VALID_FORMATS
+========================================================================
+  [PASS] 'accession' in EXT_MAP
+  [PASS] 'accession' has non-empty extension
+  [PASS] 'biosample' in EXT_MAP
+  [PASS] 'biosample' has non-empty extension
+  [PASS] 'bioproject' in EXT_MAP
+  [PASS] 'bioproject' has non-empty extension
+  [PASS] 'tsv' in EXT_MAP
+  [PASS] 'tsv' has non-empty extension
+  [PASS] 'csv' in EXT_MAP
+  [PASS] 'csv' has non-empty extension
+  [PASS] 'json' in EXT_MAP
+  [PASS] 'json' has non-empty extension
+  [PASS] accession extension
+  [PASS] tsv extension
+  [PASS] csv extension
+  [PASS] json extension
+  [PASS] biosample extension
+  [PASS] bioproject extension
+  [PASS] VALID_FORMATS matches EXT_MAP keys
+
+========================================================================
+  5. Color support
+========================================================================
+  [PASS] _supports_color(StringIO) is False
+  [PASS] NO_COLOR overrides TTY
+  [PASS] FORCE_COLOR makes non-TTY return True
+
+========================================================================
+  6. _Palette class
+========================================================================
+  [PASS] enabled RED = ANSI
+  [PASS] enabled RESET = ANSI
+  [PASS] enabled BOLD = ANSI
+  [PASS] enabled GOLD = ANSI
+  [PASS] disabled RED = ''
+  [PASS] disabled RESET = ''
+  [PASS] disabled BOLD = ''
+  [PASS] unknown attr → '' (enabled)
+  [PASS] unknown attr → '' (disabled)
+
+========================================================================
+  7. Data discovery
+========================================================================
+  [PASS] find_data_dir() finds a directory
+  [PASS] data_dir has master/
+  [PASS] data_dir has mlst/
+  [PASS] data_dir has capsule/
+  [PASS] data_dir has metadata/
+  [PASS] data_dir has gene_annotations/
+  [PASS] find_data_file locates master (with .gz fallback)
+  [PASS] master ends in .gz or .tsv
+  [PASS] _get_candidates returns list
+  [PASS] _get_candidates non-empty
+  [PASS] explicit data_dir returns same
+
+========================================================================
+  8. Master load
+========================================================================
+  [PASS] master loads without error
+  [PASS] row count > 100,000
+  [PASS] column 'accession' present
+  [PASS] column 'mlst_st' present
+  [PASS] column 'mlst_status' present
+  [PASS] column 'kl_locus' present
+  [PASS] column 'kl_type' present
+  [PASS] column 'ol_locus' present
+  [PASS] column 'ol_type' present
+  [PASS] column 'country' present
+  [PASS] column 'region' present
+  [PASS] column 'source' present
+  [PASS] column 'host' present
+  [PASS] column 'year' present
+  [PASS] column 'assembly_level' present
+  [PASS] column 'checkm_completeness' present
+  [PASS] column 'busco_complete' present
+  [PASS] no duplicate accessions
+
+========================================================================
+  9. _norm_st
+========================================================================
+  [PASS] '258' → '258'
+  [PASS] 'ST258' → '258'
+  [PASS] 'st258' → '258'
+  [PASS] ' St258 ' → '258'
+  [PASS] '11' → '11'
+
+========================================================================
+  10. _norm_kl / _norm_kt / _norm_ol / _norm_ot
+========================================================================
+  [PASS] _norm_kl('KL64') → 'KL64'
+  [PASS] _norm_kl('kl64') → 'KL64'
+  [PASS] _norm_kl('64') → 'KL64'
+  [PASS] _norm_kl('64').upper() == 'KL64'
+  [PASS] _norm_kt('K64') → 'K64'
+  [PASS] _norm_kt('64') → 'K64'
+  [PASS] _norm_kt('Capsule null') → 'Capsule null'
+  [PASS] _norm_kt('capsule null') → 'Capsule null'
+  [PASS] _norm_kt('CAPSULE NULL') → 'Capsule null'
+  [PASS] _norm_ol('OL2α.1') → 'OL2α.1'
+  [PASS] _norm_ol('2α.1') → 'OL2α.1'
+  [PASS] _norm_ol('OL13') → 'OL13'
+  [PASS] _norm_ol('13') → 'OL13'
+  [PASS] _norm_ot('O1α,2α') → 'O1α,2α'
+  [PASS] _norm_ot('1α,2α') → 'O1α,2α'
+  [PASS] _norm_ot('O13') → 'O13'
+  [PASS] _norm_ot('13') → 'O13'
+
+========================================================================
+  11. _gene_matches / _norm_gene
+========================================================================
+  [PASS] 'blaKPC-2' norm
+  [FAIL] 'blaKPC-2_1' norm
+          expected 'blakpc-21', got 'blakpc-2_1'
+  [FAIL] 'aac(6')-Ib' norm
+          expected 'aac6-ib', got "aac6'-ib"
+  [PASS] exact match: blaKPC-2
+  [PASS] case-insensitive: BLAKPC-2
+  [PASS] suffix: blaKPC-2 → blaKPC-2_1
+  [PASS] suffix: blaKPC-2 → blaKPC-2-2
+  [PASS] parenthetical: IncFIB(AP001918) matches IncFIB
+  [PASS] non-match: blaKPC-2 vs blaKPC-21 (different allele)
+
+========================================================================
+  12. _gene_col
+========================================================================
+  [PASS] finds 'gene'
+  [PASS] finds 'Gene'
+  [PASS] finds 'gene_name'
+  [PASS] finds 'replicon'
+  [PASS] None on missing cols
+
+========================================================================
+  13. _split_genes
+========================================================================
+  [PASS] single gene
+  [PASS] two genes
+  [PASS] whitespace trim
+  [PASS] empty → empty
+  [PASS] trailing comma
+
+========================================================================
+  14. Golden counts (pinned to data v1.0.0)
+========================================================================
+  [PASS] total genomes
+  [PASS] --has-st count
+  [PASS] --has-kaptive count
+  [PASS] --kt 'Capsule null' count
+  [PASS] --st 258 count
+  [PASS] --st 11 count
+  [PASS] --host 'Homo sapiens' count
+  [PASS] --amr blaKPC-2 count
+  [PASS] --vir entB count
+  [PASS] --plasmid IncFIB count
+  [PASS] --crab count
+
+========================================================================
+  15. Unique value counts (from --list)
+========================================================================
+  [PASS] unique STs = 1,640
+  [PASS] unique KL loci = 162
+  [PASS] unique OL loci = 18
+
+========================================================================
+  16. serialize() and resolve_output_paths()
+========================================================================
+  [PASS] accession format ends in newline
+  [PASS] accession line count
+  [PASS] accession contains GCA_000001.1
+  [PASS] tsv has header
+  [PASS] tsv has 3 lines (header+2)
+  [PASS] csv has commas
+  [PASS] csv has 3 lines
+  [PASS] json starts with [
+  [PASS] json ends with ]
+  [PASS] biosample dedupes SAMN1/SAMN2
+  [PASS] biosample sorted
+  [PASS] bioproject dedupes PRJNA1
+  [PASS] resolve_output_paths returns dict
+  [PASS] tsv path
+  [PASS] accession path
+
+========================================================================
+  17. Error paths via main()
+========================================================================
+  [PASS] unknown gene → exit 1
+  [PASS] unknown gene → error message
+  [PASS] unknown lineage → exit 1
+  [PASS] unknown lineage → error message
+  [PASS] unknown format → exit 1
+  [PASS] unknown format → error message
+  [PASS] --help → exit 0
+  [PASS] --help prints usage
+
+========================================================================
+  18. CLI shortcuts (--examples, --about, --version)
+========================================================================
+  [PASS] --examples exits 0
+  [PASS] --examples prints gallery
+  [PASS] --about exits 0
+  [PASS] --about mentions author
+  [PASS] --version mentions KLEOS-CLI
+  [PASS] --version mentions data version
+
+========================================================================
+  19. Lineage shortcut resolution
+========================================================================
+  [PASS] lineage ST258 matches --st 258
+  [PASS] lineage ST11 matches --st 11
+
+========================================================================
+  20. apply_or and apply_not
+========================================================================
+  [PASS] --st 258,11 (OR) matches 3697+4387
+  [PASS] --not-st 258 = total - 3697
+  [PASS] --not-st 258,11 = total - 3697 - 4387
+
+========================================================================
+  21. cmd_list
+========================================================================
+  [PASS] unknown field → exit 1
+  [PASS] unknown field mentions available
+  [PASS] --list st exits 0
+  [PASS] --list st shows unique values
+  [PASS] --list st shows ST258
+  [PASS] --list kl exits 0
+  [PASS] --list kl shows KL64
+
+========================================================================
+  22. cmd_init --help
+========================================================================
+  [PASS] init --help → exit 0
+  [PASS] init --help shows usage
+  [PASS] init --help shows --from-file
+
+========================================================================
+  23. print_banner and ASCII art
+========================================================================
+  [PASS] quiet=True → no banner
+  [PASS] quiet=False → no crash
+  [PASS] KLEOS_ASCII exists
+  [PASS] ASCII art has at least 4 lines
+
+========================================================================
+  24. _installed_data_version
+========================================================================
+  [PASS] no marker → 'unknown'
+  [PASS] plain DATA_VERSION → '2.5.0'
+  [PASS] gz DATA_VERSION → '3.0.0'
+
+========================================================================
+  25. _sha256
+========================================================================
+  [PASS] sha256('hello') correct
+
+========================================================================
+  26. _apply_config
+========================================================================
+  [PASS] config st applied
+  [PASS] config crab applied
+  [PASS] config country applied
+  [PASS] unknown config key → SystemExit
+
+========================================================================
+  TOTAL:  245
+  PASS:   243
+  FAIL:   2
+========================================================================
+
+  ✗ 2 TEST(S) FAILED
+  Review the FAIL lines above.

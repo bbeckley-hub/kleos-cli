@@ -1,0 +1,87 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kleos-cli"
+version = "0.1.0"
+description = "Command-line interface for querying the KLEOS Klebsiella pneumoniae genomic surveillance database"
+readme = {file = "README.md", content-type = "text/markdown"}
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    {name = "Brown Beckley", email = "brownbeckley94@gmail.com"},
+]
+maintainers = [
+    {name = "Brown Beckley", email = "brownbeckley94@gmail.com"},
+]
+keywords = [
+    "bioinformatics", "genomics", "klebsiella-pneumoniae", "k-pneumoniae", "klebsiella",
+    "crab", "carbapenem-resistant", "kpc", "ndm", "oxa-48",
+    "amr", "antimicrobial-resistance", "surveillance", "genomic-epidemiology",
+    "mlst", "oxford-mlst", "kaptive", "kl-locus", "ol-locus", "capsule",
+    "amrfinderplus", "vfdb", "plasmidfinder",
+    "argus", "eskape", "cli", "reproducible-research",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Healthcare Industry",
+    "Natural Language :: English",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+dependencies = [
+    "pandas>=1.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build>=1.0",
+    "twine>=5.0",
+    "pytest>=7.0",
+    "ruff>=0.1",
+]
+
+[project.scripts]
+kleos = "kleos_cli:main"
+
+[project.urls]
+Homepage       = "https://argus-db.org/kleos/"
+Documentation  = "https://argus-db.org/kleos/docs"
+Repository     = "https://github.com/bbeckley-hub/kleos-cli"
+"Bug Tracker"  = "https://github.com/bbeckley-hub/kleos-cli/issues"
+Changelog      = "https://github.com/bbeckley-hub/kleos-cli/blob/main/CHANGELOG.md"
+PyPI           = "https://pypi.org/project/kleos-cli/"
+
+[tool.setuptools]
+py-modules = ["kleos_cli"]
+
+[tool.setuptools.data-files]
+"share/kleos/data"                   = ["data/DATA_VERSION.gz"]
+"share/kleos/data/capsule"           = ["data/capsule/kaptive_all.tsv.gz"]
+"share/kleos/data/gene_annotations"  = [
+    "data/gene_annotations/amr_all.tsv.gz",
+    "data/gene_annotations/amr_gene_freq.tsv.gz",
+    "data/gene_annotations/plasmid_all.tsv.gz",
+    "data/gene_annotations/plasmid_gene_freq.tsv.gz",
+    "data/gene_annotations/vfdb_all.tsv.gz",
+    "data/gene_annotations/vfdb_gene_freq.tsv.gz",
+]
+"share/kleos/data/master"            = ["data/master/kleos_master.tsv.gz"]
+"share/kleos/data/metadata"          = ["data/metadata/kleos_metadata.tsv.gz"]
+"share/kleos/data/mlst"              = ["data/mlst/mlst_all.tsv.gz"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
