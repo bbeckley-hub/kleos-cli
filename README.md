@@ -4,6 +4,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/kleos-cli.svg)](https://pypi.org/project/kleos-cli/)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/kleos-cli.svg)](https://pypi.org/project/kleos-cli/)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/kleos-cli?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/kleos-cli)
 [![Docker Hub](https://img.shields.io/docker/v/bbeckleyhub/kleos-cli?label=Docker%20Hub&logo=docker)](https://hub.docker.com/r/bbeckleyhub/kleos-cli)
 [![Docker Pulls](https://img.shields.io/docker/pulls/bbeckleyhub/kleos-cli?label=docker%20pulls&logo=docker)](https://hub.docker.com/r/bbeckleyhub/kleos-cli)
 [![Docker Image Size](https://img.shields.io/docker/image-size/bbeckleyhub/kleos-cli/latest?label=image%20size&logo=docker)](https://hub.docker.com/r/bbeckleyhub/kleos-cli)
